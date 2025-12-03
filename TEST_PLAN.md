@@ -39,13 +39,6 @@
   - Username: `' OR 1=1--`, Password: `anything`
   - Expected: Login rejected
 
-#### 1.2 Dynamic Content
-**Page:** `/dynamic_content`
-- **Test Case 01:** Content changes on page refresh
-  - Expected: Different images and text on each refresh
-  
-- **Test Case 02:** Dynamic elements are present
-  - Expected: All 3 rows contain image and text
 
 #### 1.3 Checkboxes
 **Page:** `/checkboxes`
@@ -76,19 +69,6 @@
   
 - **Test Case 4:** Handle JS Prompt
   - Expected: Prompt with text input works correctly
-
-#### 1.6 File Upload
-**Page:** `/upload`
-- **Test Case 5:** Upload valid file
-  - Expected: File uploaded successfully
-  
-- **Test Case 6:** Upload without selecting file (Edge Case)
-  - Expected: Appropriate handling
-
-#### 1.7 File Download
-**Page:** `/download`
-- **Test Case 7:** Download file
-  - Expected: File downloads successfully
 
 #### 1.8 Hovers
 **Page:** `/hovers`
