@@ -1,0 +1,34 @@
+{
+  "validUser": {
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!"
+  },
+  "invalidUsers": [
+    {
+      "username": "invaliduser",
+      "password": "SuperSecretPassword!",
+      "expectedError": "Your username is invalid!"
+    },
+    {
+      "username": "tomsmith",
+      "password": "wrongpassword",
+      "expectedError": "Your password is invalid!"
+    }
+  ],
+  "sqlInjectionAttempts": [
+    {
+      "username": "' OR '1'='1",
+      "password": "anything"
+    },
+    {
+      "username": "admin'--",
+      "password": "anything"
+    }
+  ],
+  "xssAttempts": [
+    {
+      "username": "<script>alert('XSS')</script>",
+      "password": "test"
+    }
+  ]
+}

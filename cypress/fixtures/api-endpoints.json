@@ -1,0 +1,36 @@
+{
+  "endpoints": {
+    "statusCodes": [
+      {
+        "code": 200,
+        "description": "OK",
+        "url": "/status_codes/200"
+      },
+      {
+        "code": 301,
+        "description": "Moved Permanently",
+        "url": "/status_codes/301"
+      },
+      {
+        "code": 404,
+        "description": "Not Found",
+        "url": "/status_codes/404"
+      },
+      {
+        "code": 500,
+        "description": "Internal Server Error",
+        "url": "/status_codes/500"
+      }
+    ],
+    "basicAuth": {
+      "url": "/basic_auth",
+      "username": "admin",
+      "password": "admin"
+    },
+    "digestAuth": {
+      "url": "/digest_auth",
+      "username": "admin",
+      "password": "admin"
+    }
+  }
+}

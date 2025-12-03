@@ -1,0 +1,9 @@
+This is a sample test file for Cypress file upload testing.
+It contains simple text content to verify file upload functionality.
+
+Test Data:
+- File name: sample-upload.txt
+- Content type: text/plain
+- Purpose: Testing file upload feature
+
+Created for Cypress automation project.

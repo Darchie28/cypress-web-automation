@@ -1,0 +1,39 @@
+{
+  "name": "cypress-web-automation-project",
+  "version": "1.0.0",
+  "description": "Comprehensive Cypress web automation project testing The Internet (Heroku) application",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:functional": "cypress run --spec 'cypress/e2e/functional/**/*.cy.js'",
+    "cy:run:api": "cypress run --spec 'cypress/e2e/api/**/*.cy.js'",
+    "cy:run:performance": "cypress run --spec 'cypress/e2e/performance/**/*.cy.js'",
+    "cy:run:accessibility": "cypress run --spec 'cypress/e2e/accessibility/**/*.cy.js'",
+    "cy:run:debugging": "cypress run --spec 'cypress/e2e/debugging/**/*.cy.js'",
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:report": "cypress run && npm run generate:report",
+    "generate:report": "node scripts/generate-report.js"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "e2e",
+    "api-testing",
+    "accessibility",
+    "performance"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "axe-core": "^4.8.3",
+    "cypress-axe": "^1.5.0",
+    "cypress-mochawesome-reporter": "^3.8.1"
+  },
+  "dependencies": {}
+}
